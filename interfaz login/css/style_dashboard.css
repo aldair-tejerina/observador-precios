@@ -1,0 +1,86 @@
+/* Fuente general */
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F3F4F6; /* gris claro */
+    color: #1E3A8A; /* azul oscuro */
+}
+
+/* Header elegante */
+header {
+    background: linear-gradient(90deg, #1E3A8A, #3B82F6);
+    color: white;
+    padding: 20px 40px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    border-bottom: 3px solid #FACC15;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Título */
+header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+/* Menú */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #FACC15;
+    color: #1E3A8A;
+    font-weight: bold;
+}
+
+/* Sección principal */
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+.intro {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.1);
+}
+
+.intro h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+    color: #1E3A8A;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1E3A8A;
+    color: white;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    border-top: 3px solid #FACC15;
+}
