@@ -24,7 +24,7 @@ $nombreUsuario = $_SESSION['nombre'];
         <nav>
             <a href="dashboard.php">🏠 Panel Principal</a> |
             <a href="php/consultar_precios.php">📊 Ver Precios</a> |
-            <a href="../php/logout.php">🚪 Cerrar Sesión</a>
+            <a href="index.php">🚪 Cerrar Sesión</a>
         </nav>
     </header>
 

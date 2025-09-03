@@ -1,21 +1,18 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const form = document.getElementById("form-precio");
-  const precioInput = document.getElementById("precio");
+document.addEventListener('DOMContentLoaded', () => {
+    const tiendaSelect = document.getElementById('tienda');
+    const direccionInput = document.getElementById('direccion');
 
-  // Validación simple para que precio no sea negativo
-  precioInput.addEventListener("input", () => {
-    if (precioInput.value <= 0) {
-      precioInput.style.borderColor = "red";
-    } else {
-      precioInput.style.borderColor = "green";
-    }
-  });
+    tiendaSelect.addEventListener('change', () => {
+        const selected = tiendaSelect.options[tiendaSelect.selectedIndex];
+        direccionInput.value = selected.dataset.direccion || '';
+    });
 
-  // Validar que todos los campos requeridos estén completos antes de enviar
-  form.addEventListener("submit", (e) => {
-    if (!form.checkValidity()) {
-      e.preventDefault();
-      alert("⚠️ Completa todos los campos requeridos correctamente");
-    }
-  });
+    const form = document.getElementById('form-precio');
+    form.addEventListener('submit', (e) => {
+        const precio = parseFloat(document.getElementById('precio').value);
+        if (isNaN(precio) || precio <= 0) {
+            alert("Ingresa un precio válido mayor que 0");
+            e.preventDefault();
+        }
+    });
 });

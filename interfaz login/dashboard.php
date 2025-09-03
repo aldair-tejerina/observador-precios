@@ -12,21 +12,28 @@ $nombreUsuario = $_SESSION['nombre'];
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <title>Panel Principal - Observador de Precios</title>
     <link rel="stylesheet" href="css/style_dashboard.css">
 </head>
+
 <body>
     <header>
         <div class="header-container">
             <h1>Bienvenido, <?php echo htmlspecialchars($nombreUsuario); ?> 👋</h1>
             <nav>
-                <ul>
-                    <li><a href="precios.php">➕ Registrar Precio</a></li>
-                    <li><a href="consultar_precios.php">📊 Ver Precios</a></li>
-                    <li><a href="index.php">🚪 Cerrar Sesión</a></li>
-                </ul>
+                <nav>
+                    <ul>
+                        <li><a href="precios.php">➕ Registrar Precio</a></li>
+                        <li><a href="php/consultar_precios.php">📊 Ver Precios</a></li>
+                        <li><a href="php/productos.php">📦 Gestionar Productos</a></li>
+                        <li><a href="php/categorias.php">🏷️ Gestionar Categorías</a></li>
+                        <li><a href="index.php">🚪 Cerrar Sesión</a></li>
+                    </ul>
+                </nav>
+
             </nav>
         </div>
     </header>
@@ -42,4 +49,5 @@ $nombreUsuario = $_SESSION['nombre'];
         <p>© 2025 Observador de Precios | Proyecto académico</p>
     </footer>
 </body>
+
 </html>
